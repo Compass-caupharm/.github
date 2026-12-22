@@ -22,6 +22,8 @@ if __name__ == "__main__":
     print(c.wish())
 ```
 
+<table align="center"><tr><td>
+
 ```ansi
 $ python tree.py
            [33;1m★[0m
@@ -41,3 +43,5 @@ $ python tree.py
           [33m|||[0m
 [31;1mMerry Christmas! 🎅[0m
 ```
+
+</td></tr></table>
